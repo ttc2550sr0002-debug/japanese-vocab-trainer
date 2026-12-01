@@ -21,7 +21,7 @@ IT・工学分野の専門用語および **JLPT N2** 語彙を効率よく学�
 ### セットアップ・起動方法
 
 ```bash
-git clone [https://github.com/ttc2550sr0002-debug/japanese-vocab-trainer.git](https://github.com/ttc2550sr0002-debug/japanese-vocab-trainer.git)
+git clone https://github.com/ttc2550sr0002-debug/japanese-vocab-trainer.git
 cd japanese-vocab-trainer
 pip install -r requirements.txt
 streamlit run app.py
